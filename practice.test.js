@@ -22,3 +22,7 @@ test ('caesarCipher 1', ()=> {
 test ('caesarCipher 2', ()=> {
     expect (caesarCipher("xyz", 3)).toBe("abc")
 });
+
+test ('caesarCipher 3', ()=> {
+    expect (caesarCipher("HeLLo", 3)).toBe("KhOOr")
+});

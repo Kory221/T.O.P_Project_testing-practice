@@ -17,14 +17,18 @@ export const calculator = {
 export function caesarCipher (string, x) {
     const alphabet = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'];
     const stringArr = string.split("");
-    const alphabetMaxIndex = alphabet.length - 1;
     const newStringArr =[];
 
     for (let i=0; i < stringArr.length; i++) {
-        const charIndex = alphabet.indexOf(stringArr[i]);
+        const charIndex = alphabet.indexOf(stringArr[i].toLowerCase());
         const newIndex = (charIndex + x)%alphabet.length;
         
-        newStringArr.push(alphabet[newIndex]);
+        if (stringArr[i] === stringArr[i].toUpperCase()){
+            newStringArr.push(alphabet[newIndex].toUpperCase());
+        }
+        else {
+            newStringArr.push(alphabet[newIndex]);
+        };
     };
     const newString = newStringArr.join("");
     return newString;
