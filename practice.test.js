@@ -1,4 +1,4 @@
-import {capitalize, reverseString} from "./practice.js";
+import {capitalize, reverseString, calculator} from "./practice.js";
 
 test('capitalize "hello"', () => {
     expect(capitalize("hello")).toBe("Hello");
@@ -6,4 +6,11 @@ test('capitalize "hello"', () => {
 
 test('reverse "hello"', ()=> {
     expect(reverseString("hello")).toBe("olleh");
+});
+
+test ('calculator basic', ()=> {
+    expect (calculator.add(3,2)).toBe(5);
+    expect (calculator.subtract(3,2)).toBe(1);
+    expect (calculator.divide(3,2)).toBe(1.5);
+    expect (calculator.multiply(3,2)).toBe(6);
 });
