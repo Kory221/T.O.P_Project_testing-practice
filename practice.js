@@ -13,3 +13,16 @@ export const calculator = {
     divide : (a,b) => a / b,
     multiply : (a,b) => a * b,
 };
+
+export function caesarCipher (string, x) {
+    const alphabet = ['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'];
+    const stringArr = string.split("");
+    const newStringArr =[];
+
+    for (let i=0; i < stringArr.length; i++) {
+        const charIndex = alphabet.indexOf(stringArr[i]);
+        newStringArr.push(alphabet[charIndex + x]);
+    };
+    const newString = newStringArr.join("");
+    return newString;
+};
