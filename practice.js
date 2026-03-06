@@ -22,14 +22,9 @@ export function caesarCipher (string, x) {
 
     for (let i=0; i < stringArr.length; i++) {
         const charIndex = alphabet.indexOf(stringArr[i]);
-        let newIndex = charIndex + x;
+        const newIndex = (charIndex + x)%alphabet.length;
         
-        if (newIndex > alphabetMaxIndex) {
-            newStringArr.push(alphabet[newIndex - (alphabetMaxIndex + 1)]);
-        }
-        else {
-            newStringArr.push(alphabet[newIndex]);
-        };
+        newStringArr.push(alphabet[newIndex]);
     };
     const newString = newStringArr.join("");
     return newString;
