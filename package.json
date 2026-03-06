@@ -1,0 +1,23 @@
+{
+  "name": "t.o.p_project_testing-practice",
+  "version": "1.0.0",
+  "description": "\"Testing practice\" project on The Odin Project Curriculum (JavaScript Full-stack part)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kory221/T.O.P_Project_testing-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Kory221/T.O.P_Project_testing-practice/issues"
+  },
+  "homepage": "https://github.com/Kory221/T.O.P_Project_testing-practice#readme",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}
