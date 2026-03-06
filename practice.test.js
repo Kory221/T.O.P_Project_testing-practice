@@ -18,3 +18,7 @@ test ('calculator basic', ()=> {
 test ('caesarCipher 1', ()=> {
     expect (caesarCipher("hello", 2)).toBe("jgnnq")
 });
+
+test ('caesarCipher 2', ()=> {
+    expect (caesarCipher("xyz", 3)).toBe("abc")
+});
