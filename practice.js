@@ -52,11 +52,16 @@ export function analyzeArray (arr) {
         };
     };
 
+    //with reduce, if arr = [], we would get an error,
+    //So best practice would be like we did with min (we would get min = undefined iff arr =[])
     const max = arr.reduce((max, current) => current > max ? current : max);
+
+    const length = arr.length;
 
     return {
         average,
         min,
         max,
+        length,
     };
 };
