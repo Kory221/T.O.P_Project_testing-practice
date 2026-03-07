@@ -52,8 +52,11 @@ export function analyzeArray (arr) {
         };
     };
 
+    const max = arr.reduce((max, current) => current > max ? current : max);
+
     return {
         average,
         min,
+        max,
     };
 };
