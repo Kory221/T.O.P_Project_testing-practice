@@ -20,14 +20,20 @@ export function caesarCipher (string, x) {
     const newStringArr =[];
 
     for (let i=0; i < stringArr.length; i++) {
-        const charIndex = alphabet.indexOf(stringArr[i].toLowerCase());
-        const newIndex = (charIndex + x)%alphabet.length;
-        
-        if (stringArr[i] === stringArr[i].toUpperCase()){
-            newStringArr.push(alphabet[newIndex].toUpperCase());
-        }
+
+        if (!alphabet.includes(stringArr[i].toLowerCase())) {
+            newStringArr.push(stringArr[i]);
+        }  
         else {
-            newStringArr.push(alphabet[newIndex]);
+            const charIndex = alphabet.indexOf(stringArr[i].toLowerCase());
+            const newIndex = (charIndex + x)%alphabet.length;
+
+            if (stringArr[i] === stringArr[i].toUpperCase()){
+            newStringArr.push(alphabet[newIndex].toUpperCase());
+            }
+            else {
+                newStringArr.push(alphabet[newIndex]);
+            };
         };
     };
     const newString = newStringArr.join("");

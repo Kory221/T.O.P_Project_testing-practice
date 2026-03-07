@@ -16,13 +16,17 @@ test ('calculator basic', ()=> {
 });
 
 test ('caesarCipher 1', ()=> {
-    expect (caesarCipher("hello", 2)).toBe("jgnnq")
+    expect (caesarCipher("hello", 2)).toBe("jgnnq");
 });
 
 test ('caesarCipher 2', ()=> {
-    expect (caesarCipher("xyz", 3)).toBe("abc")
+    expect (caesarCipher("xyz", 3)).toBe("abc");
 });
 
 test ('caesarCipher 3', ()=> {
-    expect (caesarCipher("HeLLo", 3)).toBe("KhOOr")
+    expect (caesarCipher("HeLLo", 3)).toBe("KhOOr");
+});
+
+test ('caesarCipher 4', ()=> {
+    expect (caesarCipher ("Hello, World!", 3)).toBe("Khoor, Zruog!");
 });
