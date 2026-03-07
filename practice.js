@@ -39,3 +39,21 @@ export function caesarCipher (string, x) {
     const newString = newStringArr.join("");
     return newString;
 };
+
+export function analyzeArray (arr) {
+    const sum = arr.reduce((acc, current) => acc + current, 0);
+    const average = sum / arr.length;
+
+    let min = arr[0];
+
+    for (let i = 1; i < arr.length; i++) {
+        if (arr[i] < min) {
+            min = arr[i];
+        };
+    };
+
+    return {
+        average,
+        min,
+    };
+};
